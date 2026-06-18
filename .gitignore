@@ -1,0 +1,9 @@
+build/
+data_test/
+data_actual_test/
+data_actual_benchmark/
+data_introsort_test/
+charts_introsort_test/
+*.exe
+*.o
+__pycache__/
